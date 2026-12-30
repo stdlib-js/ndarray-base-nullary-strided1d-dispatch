@@ -62,7 +62,7 @@
     "@stdlib/ndarray-ndims": "^0.2.3",
     "@stdlib/object-assign": "^0.2.3",
     "@stdlib/string-format": "^0.2.3",
-    "@stdlib/types": "^0.5.1",
+    "@stdlib/types": "^0.6.0",
     "@stdlib/utils-define-nonenumerable-read-only-property": "^0.2.3",
     "@stdlib/error-tools-fmtprodmsg": "^0.2.3"
   },
@@ -76,7 +76,7 @@
     "@stdlib/ndarray-base-ctor": "^0.3.1",
     "@stdlib/ndarray-ctor": "^0.3.1",
     "@stdlib/ndarray-dtypes": "^0.4.1",
-    "@stdlib/ndarray-from-scalar": "^0.3.1",
+    "@stdlib/ndarray-tensor0d-generic": "github:stdlib-js/ndarray-tensor0d-generic#main",
     "@stdlib/ndarray-to-array": "^0.2.2",
     "@stdlib/random-array-discrete-uniform": "^0.2.2",
     "@stdlib/random-array-uniform": "^0.2.2",
